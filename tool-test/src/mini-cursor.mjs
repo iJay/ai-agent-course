@@ -24,7 +24,7 @@ const tools = [
 const modelWithTools = model.bindTools(tools);
 
 // agent 执行函数
-async function runAgentWithTools(query, maxIterations = 30) {
+async function runAgentWithTools(query) {
   const messages = [
     // 设定模型行为规则（最高优先级上下文）
     // 不参与对话内容本身，控制模型“角色 / 行为边界 / 输出风格”，通常放在最前
@@ -52,7 +52,7 @@ async function runAgentWithTools(query, maxIterations = 30) {
     new HumanMessage(query)
   ]
 
-  for (let i = 0;i < maxIterations;i++) {
+  while (true) {
     console.log(chalk.bgGreen(`⏳ 正在等待 AI 思考...`));
     const response = await modelWithTools.invoke(messages);
     messages.push(response);
