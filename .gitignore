@@ -2,3 +2,4 @@ node_modules/*
 dist/*
 /tool-test/react-todo-app/*
 .env
+.DS_Store

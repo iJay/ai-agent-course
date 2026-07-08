@@ -41,9 +41,9 @@ async function runAgentWithTools(query) {
         - execute_command 重要规则：
         - workingDirectory 参数会自动切换到指定目录
         - 当使用 workingDirectory 时，绝对不要在 command 中使用 cd
-        - 错误示例: { command: "cd react-todo-app && pnpm install", workingDirectory: "react-todo-app" }
+        - 错误示例: { command: "cd react-todo-app && npm install", workingDirectory: "react-todo-app" }
         这是错误的！因为 workingDirectory 已经在 react-todo-app 目录了，再 cd react-todo-app 会找不到目录
-        - 正确示例: { command: "pnpm install", workingDirectory: "react-todo-app" }
+        - 正确示例: { command: "npm install", workingDirectory: "react-todo-app" }
         这样就对了！workingDirectory 已经切换到 react-todo-app，直接执行命令即可
         - write_file重要规则：当写入 React 组件文件（如 App.tsx）时，如果存在对应的 CSS 文件（如 App.css），在其他 import 语句后加上这个 css 的导入
       `
@@ -55,6 +55,11 @@ async function runAgentWithTools(query) {
   while (true) {
     console.log(chalk.bgGreen(`⏳ 正在等待 AI 思考...`));
     const response = await modelWithTools.invoke(messages);
+    // 此时response 是一个 AIMessageChunk 对象，包含 content 和 tool_calls 属性
+    // content 是模型生成的文本内容
+    // tool_calls 是模型调用的工具列表
+    // 将 response 添加到 messages 中
+    console.log(response);
     messages.push(response);
 
     // 检查是否有工具调用
@@ -82,7 +87,7 @@ async function runAgentWithTools(query) {
 // echo 在 windows 可能不支持，可以去掉 echo 试试，不一定需要用户选择，或者换成 windows 的命令写法
 const case1 = `
     创建一个功能丰富的 React TodoList 应用：
-    1. 创建项目：echo -e "n\nn" | pnpm create vite react-todo-app --template react-ts
+    1. 创建项目：echo -e "n\nn" | npm create vite react-todo-app --template react-ts
     2. 修改 src/App.tsx，实现完整功能的 TodoList：
     - 添加、删除、编辑、标记完成
     - 分类筛选（全部/进行中/已完成）
@@ -97,11 +102,11 @@ const case1 = `
     - 使用 CSS transitions
     5. 列出目录确认
 
-    注意：使用 pnpm，功能要完整，样式要美观，要有动画效果
+    注意：使用 npm，功能要完整，样式要美观，要有动画效果
 
     之后在 react-todo-app 项目中：
-    1. 使用 pnpm install 安装依赖
-    2. 使用 pnpm run dev 启动服务器
+    1. 使用 npm install 安装依赖
+    2. 使用 npm run dev 启动服务器
 `;
 
 try {
