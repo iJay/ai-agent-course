@@ -23,9 +23,24 @@ const mcpClient = new MultiServerMCPClient({
         "/Users/mac/Desktop/iDoc/Programming/code/ai-agent-course/tool-test/src/my-mcp-server.mjs"
       ]
     },
-    // "amap-maps-streamableHTTP": {
-    //   url: "https://mcp.amap.com/mcp?key=18ed267c14cf0e602091493de6705113"
-    // }
+    "amap-maps-streamableHTTP": {
+      url: "https://mcp.amap.com/mcp?key=18ed267c14cf0e602091493de6705113"
+    },
+    "filesystem": {
+      command: "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        ...(process.env.ALLOWED_PATHS.split(',') || '')
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    }
   }
 })
 
@@ -55,10 +70,19 @@ async function runAgentwithTools(query) {
       const foundTool = tools.find(t => t.name === toolCall.name)
       if (foundTool) {
         const toolResult = await foundTool.invoke(toolCall.args);
+
+        // 确保content是字符串类型
+        let contentStr = ''
+        if (typeof toolResult === 'string') {
+          contentStr = toolResult
+        } else if (toolResult && toolResult.text) {
+          // FuleSystem MCP封装的这些tool返回的是对象。有text属性
+          contentStr = toolResult.text
+        }
         messages.push(
           new ToolMessage(
             {
-              content: toolResult,
+              content: contentStr,
               too_call_id: toolCall.id
             }
           )
@@ -68,6 +92,7 @@ async function runAgentwithTools(query) {
   }
   return messages[messages.length - 1].content;
 }
-
-await runAgentwithTools('北京南站附近的酒店，以及去的路线')
+// await runAgentWithTools("北京南站附近的5个酒店，以及去的路线");
+// await runAgentWithTools("北京南站附近的5个酒店，以及去的路线，路线规划生成文档保存到 /Users/guang/Desktop 的一个 md 文件");
+await runAgentwithTools('上海虹桥动车站点附近的3个酒店，如果有图片的话拿到酒店图片，打开浏览器，展示酒店的图片，每个 tab 一个 url 展示，并且在把那个页面标题改为酒店名。')
 await mcpClient.close();
