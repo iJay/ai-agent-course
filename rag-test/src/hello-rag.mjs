@@ -12,7 +12,7 @@ const model = new ChatOpenAI({
   }
 })
 
-// OpenAIEmbeddings是嵌入模型
+// 创建Embedding模型 OpenAIEmbeddings是嵌入模型
 const embeddings = new OpenAIEmbeddings({
   apiKey: process.env.OPENAI_API_KEY,
   model: process.env.EMBEDDINGS_MODEL_NAME,
@@ -87,10 +87,10 @@ const documents = [
   }),
 ];
 
-// 用嵌入模型把这些文档向量化后存入向量数据库
+// 用嵌入模型把这些文档向量化后存入向量数据库 （MemoryVectorStore是内存版向量数据库）真正保存的是：向量+原文+metadata
 const vectorStore = await MemoryVectorStore.fromDocuments(documents, embeddings)
 
-// 这里的k是3就是返回余弦相似度最大的3个Document
+// 这里的k是3就是返回余弦相似度最大的3个Document 只是创建了一个retriever对象
 const retriever = vectorStore.asRetriever({ k: 3 })
 
 const questions = [
@@ -104,10 +104,33 @@ for (const question of questions) {
 
   // 使用retriever获取文档
   const retrievedDocs = await retriever.invoke(question);
+  console.log("retrievedDocs==============\n", retrievedDocs);
+  /**
+   * 返回的的类似数据结构：[
+      {
+        pageContent: "东东是光光最好的朋友，他是一个安静而聪明的男孩。东东喜欢读书和画画，他的画总是充满了想象力。虽然性格不同，但东东和光光从幼儿园就认识了，他们一起度过了无数个快乐的时光。",
+        metadata: {
+          chapter: 2,
+          character: "东东",
+          type: "角色介绍",
+          mood: "温馨"
+        },
+        id: undefined
+      },
+      ...,
+      ]
+   */
 
   // 使用similaritySearchVectorWithScore 获取相似度评分
+  /**
+   * 返回的的类似数据结构：[
+      [doc2,0.06],
+      [doc5,0.12],
+      [doc6,0.19]
+      ]
+   */
   const scoredResults = await vectorStore.similaritySearchWithScore(question, 3)
-
+  console.log("scoredResults==============\n", scoredResults);
   // 打印用到的文档和相似度评分
   console.log("\n【检索到的文档及相似度评分】");
 
@@ -137,3 +160,8 @@ for (const question of questions) {
   console.log(response.content);
   console.log("\n");
 }
+
+/**
+ * 整体思路总结：基于嵌入模型把文档向量化，存入向量数据库，查询的时候把 prompt 向量化，根据余弦相
+似度，来检索最相近的向量，然后把相关文档放到 prompt 里
+ */
