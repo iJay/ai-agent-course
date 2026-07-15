@@ -36,6 +36,10 @@ async function getEmbedding(text) {
   return result;
 }
 
+/**
+ * 确保数据库中集合是存在的 如不存在则新建
+ * @param {*} bookId 
+ */
 async function ensureCollection(bookId) {
   try {
     const hasCollection = await client.hasCollection({
@@ -81,46 +85,6 @@ async function ensureCollection(bookId) {
     }
   } catch (error) {
     console.error('创建集合时出错:', error.message);
-    throw error;
-  }
-}
-
-/**
- * 将文档块批量插入到 Milvus（流式处理）
- */
-async function insertChunksBatch(chunks, bookId, chapterNum) {
-  try {
-    if (chunks.length === 0) {
-      return 0;
-    }
-
-    // 为每个文档块生成向量并构建插入数据
-    const insertData = await Promise.all(
-      chunks.map(async (chunk, chunkIndex) => {
-        const vector = await getEmbedding(chunk);
-        // 手动生成 ID：book_id_chapterNum_index
-        return {
-          id: `${bookId}_${chapterNum}_${chunkIndex}`,
-          book_id: bookId,
-          book_name: BOOK_NAME,
-          chapter_num: chapterNum,
-          index: chunkIndex,
-          content: chunk,
-          vector: vector
-        }
-      })
-    )
-    console.log(`  ✓ 生成 ${insertData.length} 个向量\n`);
-    // 批量插入到 Milvus
-    const insertResult = await client.insert({
-      collection_name: COLLECTION_NAME,
-      data: insertData
-    });
-
-    return Number(insertResult.insert_cnt) || 0;
-  } catch (error) {
-    console.error(`插入章节 ${chapterNum} 的数据时出错:`, error.message);
-    console.error('错误详情:', error);
     throw error;
   }
 }
@@ -174,6 +138,46 @@ async function loadAndProcessEPubStreaming(bookId) {
     return totalInserted;
   } catch (error) {
     console.error('加载 EPUB 文件时出错:', error.message);
+    throw error;
+  }
+}
+
+/**
+ * 将文档块批量插入到 Milvus（流式处理）
+ */
+async function insertChunksBatch(chunks, bookId, chapterNum) {
+  try {
+    if (chunks.length === 0) {
+      return 0;
+    }
+
+    // 为每个文档块生成向量并构建插入数据
+    const insertData = await Promise.all(
+      chunks.map(async (chunk, chunkIndex) => {
+        const vector = await getEmbedding(chunk);
+        // 手动生成 ID：book_id_chapterNum_index
+        return {
+          id: `${bookId}_${chapterNum}_${chunkIndex}`,
+          book_id: bookId,
+          book_name: BOOK_NAME,
+          chapter_num: chapterNum,
+          index: chunkIndex,
+          content: chunk,
+          vector: vector
+        }
+      })
+    )
+    console.log(`  ✓ 生成 ${insertData.length} 个向量\n`);
+    // 批量插入到 Milvus
+    const insertResult = await client.insert({
+      collection_name: COLLECTION_NAME,
+      data: insertData
+    });
+
+    return Number(insertResult.insert_cnt) || 0; // 这里的insert_cnt是插入成功的记录数
+  } catch (error) {
+    console.error(`插入章节 ${chapterNum} 的数据时出错:`, error.message);
+    console.error('错误详情:', error);
     throw error;
   }
 }
