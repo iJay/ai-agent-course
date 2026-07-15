@@ -1,6 +1,6 @@
 import { InMemoryChatMessageHistory } from "@langchain/core/chat_history";
 import { HumanMessage, AIMessage, trimMessages } from "@langchain/core/messages";
-import { getEncoding } from "js-tiktoken";
+import { getEncoding } from "js-tiktoken"; // 用 js-tiktoken 这个包来计算 token 数量
 
 // ========== 1. 按消息数量截断 ==========
 async function messageCountTruncation () {
@@ -63,7 +63,7 @@ async function tokenCountTruncation() {
     { type: 'human', content: '我喜欢艺术和音乐' },
     { type: 'ai', content: '艺术和音乐都是很好的爱好，它们能激发创作灵感。' },
     { type: 'human', content: '我擅长 UI/UX 设计' },
-    { type: 'ai', content: 'UI/UX 设计非常重要，好的用户体验能让产品更成功！' },
+    { type: 'ai', content: 'UI/UX 设计非常重要，好的用户体验能让产品更成功！哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈' },
   ]
 
   // 添加所有消息
