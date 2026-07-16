@@ -79,8 +79,8 @@ async function tokenCountTruncation() {
 
   // 使用 trimMessages API：使用 js-tiktoken 计算 token 数量
   const trimmedMessages = await trimMessages(allMessages, {
-    maxTokens: maxTokens,
-    tokenCounter: async (msgs) => countTokens(msgs, enc),
+    maxTokens: maxTokens, // 允许保留的最大 token 数
+    tokenCounter: async (msgs) => countTokens(msgs, enc), // 用这个函数计算 token 数
     strategy: "last", // 保留最近的消息
   });
 
