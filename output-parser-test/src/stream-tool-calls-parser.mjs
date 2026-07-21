@@ -47,13 +47,13 @@ try {
   for await (const chunk of stream) {
     if (chunk.length > 0) {
       const toolCall = chunk[0];
-
+      console.log('chunk',chunk)
       // 获取当前工具调用的完整参数内容
       const currentContent = JSON.stringify(toolCall.args || {}, null, 2);
 
       if (currentContent.length > lastContent.length) {
-          const newText = currentContent.slice(lastContent.length);
-          process.stdout.write(newText); // 实时输出到控制台
+          // const newText = currentContent.slice(lastContent.length);
+          // process.stdout.write(newText); // 实时输出到控制台
           lastContent = currentContent; // 更新已读进度
       }
 

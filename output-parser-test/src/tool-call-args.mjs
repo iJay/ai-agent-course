@@ -13,7 +13,6 @@ const model = new ChatOpenAI({
 });
 
 // 定义结构化输出的schema
-// 定义结构化输出的 schema
 const scientistSchema = z.object({
   name: z.string().describe("科学家的全名"),
   birth_year: z.number().describe("出生年份"),
