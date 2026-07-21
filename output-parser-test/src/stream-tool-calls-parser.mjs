@@ -35,6 +35,7 @@ const modelWithTool = model.bindTools([
 // 1. 绑定工具并挂载解析器
 // JsonOutputToolsParser 的作用解析tool_call_chunks中的内容，拼接成符合json格式规范的对象
 const parser = new JsonOutputToolsParser();
+// 这里的pipe表示：模型产生的 Tool Call 自动交给 Parser 转换
 const chain = modelWithTool.pipe(parser);
 
 try {
