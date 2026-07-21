@@ -41,7 +41,7 @@ try {
     chunkCount++;
     const content = chunk.content;
     fullContent += content;
-    process.stdout.write(content);// 实时显示流式文本
+    process.stdout.write(content);// 实时显示流式文本 流式的情况下，用outputparser还是更适合的。
   }
   console.log(`\n\n✅ 共接收 ${chunkCount} 个数据块\n`);
 

@@ -33,6 +33,7 @@ const modelWithTool = model.bindTools([
 ])
 
 // 1. 绑定工具并挂载解析器
+// JsonOutputToolsParser 的作用解析tool_call_chunks中的内容，拼接成符合json格式规范的对象
 const parser = new JsonOutputToolsParser();
 const chain = modelWithTool.pipe(parser);
 
@@ -47,15 +48,15 @@ try {
   for await (const chunk of stream) {
     if (chunk.length > 0) {
       const toolCall = chunk[0];
-      console.log('chunk',chunk)
+      // console.log('chunk',chunk)
       // 获取当前工具调用的完整参数内容
-      const currentContent = JSON.stringify(toolCall.args || {}, null, 2);
+      // const currentContent = JSON.stringify(toolCall.args || {}, null, 2);
 
-      if (currentContent.length > lastContent.length) {
-          const newText = currentContent.slice(lastContent.length);
-          process.stdout.write(newText); // 实时输出到控制台
-          lastContent = currentContent; // 更新已读进度
-      }
+      // if (currentContent.length > lastContent.length) {
+      //     const newText = currentContent.slice(lastContent.length);
+      //     process.stdout.write(newText + '\n-----------------\n'); // 实时输出到控制台
+      //     lastContent = currentContent; // 更新已读进度
+      // }
 
       console.log(toolCall.args);
     }

@@ -23,8 +23,19 @@ const schema = z.object({
 });
 
 // 底层是tool calls 但是这里会在json生成完通过后校验后再返回，所以只有一个chunk包含完整json 这样明显不是真的流式
+// 给原始 LLM 增加“结构化输出能力”，返回一个新的 Runnable 模型。
 const structuredModel = model.withStructuredOutput(schema);
-
+// 此时 LangChain 内部会做类似：
+/*```json
+  schema
+  |
+  +----------------+
+  |                |
+  v                v
+  Tool Schema       Output Parser
+  (支持tool模型)    (不支持tool模型)
+  根据模型能力选择实现方式。
+*/
 const prompt = `详细介绍莫扎特的信息。`;
 
 console.log("🌊 流式结构化输出演示（withStructuredOutput）\n");
@@ -35,7 +46,9 @@ try {
   let result = '';
 
   console.log("📡 接收流式数据:\n");
+  console.log('stream', JSON.stringify(stream, null, 2));
 
+  // stream 是结构化对象的流
   for await (const chunk of stream) {
     chunkCount++;
     result = chunk;
@@ -60,5 +73,5 @@ try {
 }
 
 } catch (error) {
-  
+  console.error("\n❌ 错误:", error.message);
 }
