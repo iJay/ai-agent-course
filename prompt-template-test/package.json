@@ -11,6 +11,8 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@zilliz/milvus2-sdk-node": "^2.6.9",
+    "@langchain/community": "^1.1.13",
     "@langchain/core": "^1.2.3",
     "@langchain/openai": "^1.5.5",
     "dotenv": "^17.4.2"

@@ -1,0 +1,9 @@
+# Prompt Template 组件化管理prompt
+
+PromptTemplate:提示词模版，可以填入占位符变量
+ChatPromptTemplate:对话形式 (messages数组)的提示词模版
+FewShotPromptTemplate:生成带示例的提示词模版
+FewShotChatTemplatePromptTemplate:生成带示例的提示词模版，对话形式
+LengthBasedExampleSelector:根据长度选择合适的示例
+SemanticSimilarityExampleSelector:选择语义相近的示例
+PipelinePromptTemplate:合并多个 Prompt Template 成一个大的 Prompt Template
