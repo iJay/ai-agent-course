@@ -30,7 +30,7 @@ const readFileTool = tool(
   }
 )
 
-const tools = [readFileTool]
+const tools = [ readFileTool ]
 
 const modelWithTools = model.bindTools(tools);
 
@@ -46,12 +46,12 @@ const messages = [
       - read_file: 读取文件内容（使用此工具来获取文件内容）`
   ),
   new HumanMessage(
-    `请读取 ./src/tool-file-read.mjs 文件内容并解释代码`
+    `请读取 ./src/02-tool-file-read.mjs 文件内容并解释代码`
   )
 ]
 
 let response = await modelWithTools.invoke(messages);
-console.log(response);
+console.log("第一次绑定工具调用后的ai回复：", response);
 
 // 把ai返回的消息放到messages数组里，也就是对话记录。
 messages.push(response);
@@ -80,14 +80,14 @@ while(response.tool_calls && response.tool_calls.length > 0) {
   // 将工具结果添加到历史
   response.tool_calls.forEach((toolCall, index) => {
     messages.push(
-      new ToolMessage({
+      new /* ToolMessage */({
         content: toolResults[index],
         tool_call_id: toolCall.id,
       })
     )
   })
-
-  // 在第调用模型，传入工具结果
+  console.log("工具调用结果：", toolResults);
+  // 再次调用模型，传入工具调用结果
   response = await modelWithTools.invoke(messages);
 }
 
