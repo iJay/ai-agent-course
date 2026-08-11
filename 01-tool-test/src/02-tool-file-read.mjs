@@ -63,11 +63,11 @@ while(response.tool_calls && response.tool_calls.length > 0) {
   // 执行所有工具调用
   const toolResults = await Promise.all(
     response.tool_calls.map(async (toolCall) => {
-      const tool = tools.find(t => t.name === toolCall.name) // 查找工具
+      const tool = tools.find(t => t.name === toolCall.name) // 根据AI返回的tool_call信息查找本地定义的工具
       if (!tool) {
         return `[错误] 未找到工具: ${toolCall.name}`;
       }
-      console.log(`  [执行工具] ${toolCall.name}(${JSON.stringify(toolCall.args)})`)
+      console.log(`开始  [执行工具] ${toolCall.name}(${JSON.stringify(toolCall.args)})`)
       try {
         // 调用查找到的工具，并传入工具的参数
         const result = await tool.invoke(toolCall.args);
@@ -80,16 +80,23 @@ while(response.tool_calls && response.tool_calls.length > 0) {
   // 将工具结果添加到历史
   response.tool_calls.forEach((toolCall, index) => {
     messages.push(
-      new /* ToolMessage */({
+      new ToolMessage({
         content: toolResults[index],
         tool_call_id: toolCall.id,
       })
     )
   })
   console.log("工具调用结果：", toolResults);
-  // 再次调用模型，传入工具调用结果
+  // 再次调用模型，传入所有工具调用的结果
   response = await modelWithTools.invoke(messages);
 }
 
 console.log(`\n[最终结果]：`);
 console.log(response.content);
+
+/**
+ * SystemMessage 设置AI是谁 可以干什么 有什么能力 以及一些回答、行为的规范等
+ * HumanMessage 用户输入的信息
+ * AIMessage AI回复的消息
+ * ToolMessage 调用工具的结果返回
+ */
