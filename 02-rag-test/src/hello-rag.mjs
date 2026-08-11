@@ -12,7 +12,7 @@ const model = new ChatOpenAI({
   }
 })
 
-// 创建Embedding模型 OpenAIEmbeddings是嵌入模型
+// 创建Embedding模型 OpenAIEmbeddings是多个嵌入模型的一层抽象类
 const embeddings = new OpenAIEmbeddings({
   apiKey: process.env.OPENAI_API_KEY,
   model: process.env.EMBEDDINGS_MODEL_NAME,
