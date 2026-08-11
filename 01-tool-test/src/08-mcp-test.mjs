@@ -27,15 +27,15 @@ const mcpClient = new MultiServerMCPClient({
     },
     "filesystem": {
       command: "npx",
-      "args": [
+      args: [
         "-y",
         "@modelcontextprotocol/server-filesystem",
         ...(process.env.ALLOWED_PATHS.split(',') || '')
       ]
     },
     "chrome-devtools": {
-      "command": "npx",
-      "args": [
+      command: "npx",
+      args: [
         "-y",
         "chrome-devtools-mcp@latest"
       ]
