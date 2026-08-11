@@ -2,9 +2,7 @@ import { HumanMessage, SystemMessage, ToolMessage } from "@langchain/core/messag
 import { MultiServerMCPClient } from "@langchain/mcp-adapters";
 import { ChatOpenAI } from "@langchain/openai";
 import chalk from "chalk";
-import dotenv from 'dotenv';
-
-dotenv.config()
+import 'dotenv/config';
 
 const model = new ChatOpenAI({
   modelName: 'qwen-plus',
@@ -20,7 +18,8 @@ const mcpClient = new MultiServerMCPClient({
     'my-mcp-server': {
       command: 'node',
       args: [
-        "/Users/mac/Desktop/iDoc/Programming/code/ai-agent-course/tool-test/src/my-mcp-server.mjs"
+        "/Users/hblx2/Desktop/myDoc/ai/ai-agent-course/01-tool-test/src/06-my-mcp-server.mjs" // window环境
+        // "/Users/mac/Desktop/iDoc/Programming/code/ai-agent-course/tool-test/src/my-mcp-server.mjs" // mac 环境
       ]
     }
   }
@@ -76,7 +75,7 @@ async function runAgentWithTools(query) {
   return messages[messages.length - 1].content
 }
 
-// await runAgentWithTools("查一下用户 002 的信息");
-await runAgentWithTools("MCP server的使用指南是什么？");
-// 关闭子进程
+await runAgentWithTools("查一下用户 002 的信息");
+// await runAgentWithTools("MCP server的使用指南是什么？");
+// 关闭node my-mcp-server.mjs这个子进程
 await mcpClient.close();

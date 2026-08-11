@@ -1,11 +1,11 @@
 import 'dotenv/config';
 import { HumanMessage, SystemMessage, ToolMessage } from "@langchain/core/messages";
 import { ChatOpenAI } from "@langchain/openai";
-import { executeCommandTool, listDirectoryTool, readFileTool, writeFileTool } from './all-tools.mjs';
+import { executeCommandTool, listDirectoryTool, readFileTool, writeFileTool } from './04-all-tools.mjs';
 import chalk from 'chalk';
 
 const model = new ChatOpenAI({
-  modelName: 'qwen-plus',
+  modelName: process.env.OPENAI_MODEL_NAME,
   apiKey: process.env.OPENAI_API_KEY,
   temperature: 0,
   configuration: {
@@ -46,6 +46,7 @@ async function runAgentWithTools(query) {
         - 正确示例: { command: "npm install", workingDirectory: "react-todo-app" }
         这样就对了！workingDirectory 已经切换到 react-todo-app，直接执行命令即可
         - write_file重要规则：当写入 React 组件文件（如 App.tsx）时，如果存在对应的 CSS 文件（如 App.css），在其他 import 语句后加上这个 css 的导入
+        - 
       `
     ),
     // （用户消息）真实用户输入

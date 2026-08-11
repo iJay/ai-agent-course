@@ -1,10 +1,8 @@
-import { HumanMessage, ToolMessage } from "@langchain/core/messages";
+import { HumanMessage, ToolMessage, SystemMessage } from "@langchain/core/messages";
 import { MultiServerMCPClient } from "@langchain/mcp-adapters";
 import { ChatOpenAI } from "@langchain/openai";
 import chalk from "chalk";
-import dotenv from 'dotenv';
-
-dotenv.config()
+import 'dotenv/config';
 
 const model = new ChatOpenAI({
   modelName: 'qwen-plus',
@@ -20,7 +18,8 @@ const mcpClient = new MultiServerMCPClient({
     "my-mcp-server": {
       command: "node",
       args: [
-        "/Users/mac/Desktop/iDoc/Programming/code/ai-agent-course/tool-test/src/my-mcp-server.mjs"
+        "/Users/hblx2/Desktop/myDoc/ai/ai-agent-course/01-tool-test/src/06-my-mcp-server.mjs" // window环境
+        // "/Users/mac/Desktop/iDoc/Programming/code/ai-agent-course/tool-test/src/my-mcp-server.mjs" // mac 环境
       ]
     },
     "amap-maps-streamableHTTP": {
@@ -46,9 +45,18 @@ const mcpClient = new MultiServerMCPClient({
 
 const tools = await mcpClient.getTools();
 const modelWithTools = model.bindTools(tools);
+const res = await mcpClient.listResources();
+let resourceContent = ''
+for (const [serverName, resources] of Object.entries(res)) {
+  for (const resource of resources) {
+    const content = await mcpClient.readResource(serverName, resource.uri);
+    resourceContent += content[0].text
+  }
+}
 
 async function runAgentwithTools(query) {
   const messages = [
+    new SystemMessage(resourceContent),
     new HumanMessage(query)
   ]
 
@@ -93,6 +101,7 @@ async function runAgentwithTools(query) {
   return messages[messages.length - 1].content;
 }
 // await runAgentWithTools("北京南站附近的5个酒店，以及去的路线");
-// await runAgentWithTools("北京南站附近的5个酒店，以及去的路线，路线规划生成文档保存到 /Users/guang/Desktop 的一个 md 文件");
+// await runAgentWithTools('北京南站附近的5个酒店，以及去的路线，路线规划生成文档保存到 /Users/hblx2/Desktop/myDoc/ai/ai-agent-course/01-tool-test/src 的一个 md 文件');
+
 await runAgentwithTools('上海虹桥动车站点附近的3个酒店，如果有图片的话拿到酒店图片，打开浏览器，展示酒店的图片，每个 tab 一个 url 展示，并且在把那个页面标题改为酒店名。')
 await mcpClient.close();

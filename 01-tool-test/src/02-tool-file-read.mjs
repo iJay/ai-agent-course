@@ -82,7 +82,7 @@ while(response.tool_calls && response.tool_calls.length > 0) {
     messages.push(
       new ToolMessage({
         content: toolResults[index],
-        tool_call_id: toolCall.id,
+        tool_call_id: toolCall.id, // 这里要用toolCall对应的id来关联执行结果
       })
     )
   })
