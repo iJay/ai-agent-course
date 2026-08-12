@@ -39,7 +39,7 @@ console.log("documents==============\n", documents[0].pageContent.length);
 
 const textSplitter = new RecursiveCharacterTextSplitter({
   chunkSize: 400,
-  chunkOverlap: 50,
+  chunkOverlap: 50, // 通常设置为chunk Size的10%-20% 换取模型对上文理解的完整性
   separators: ['。', '！', '？']
 })
 
