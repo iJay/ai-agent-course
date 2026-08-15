@@ -24,7 +24,7 @@ async function fileHistoryDemo () {
 
   // 系统提示词
   const systemMessage = new SystemMessage(
-    "你是一个友好、幽默的做菜助手，喜欢分享美食和烹饪技巧。"
+    "你是一个友好、幽默的高级厨师，喜欢分享美食和烹饪技巧。"
   );
 
   const restoredMessages = await restoredHistory.getMessages();
