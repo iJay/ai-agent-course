@@ -58,7 +58,7 @@ async function main () {
 
     // 加载集合
     console.log('\nLoading collection...');
-    // 这里的记载是因为 一般在创建索引后还需要加载数据到内存中，以便后续的查询操作
+    // 这里的加载是因为 一般在创建索引后还需要加载数据到内存中，以便后续的查询操作
     await client.loadCollection({ collection_name: COLLECTION_NAME });
     console.log('Collection loaded');
     
