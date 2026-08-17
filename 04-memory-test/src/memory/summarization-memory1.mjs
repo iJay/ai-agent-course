@@ -12,7 +12,7 @@ const model = new ChatOpenAI({
   },
 });
 
-// ========== 总结策略演示 ==========
+// ========== 总结策略演示（基于会话数量） ==========
 // 总结历史对话的函数
 async function summarizeHistory(messages) {
   if (messages.length === 0) return "";
@@ -34,14 +34,11 @@ async function summarizeHistory(messages) {
     * "invalid_tool_calls": []
     * }
     * ...]
-   * 这种对象不能直接放进 Prompt，需要使用 getBufferString 转换成纯文本字符串
+   * 把整段历史对话嵌入一条总结 Prompt 的文本里面需要使用 getBufferString 转换成纯文本字符串
    */
   // 转化之前打印一下messages
   console.log("转化之前打印一下messages", messages);
-  const conversationText = getBufferString(messages, {
-    humanPrefix: "用户", // 这里如果不替换，默认就是 "Human" 如： Human: 我想学做红烧肉
-    aiPrefix: "助手", // 这里如果不替换，默认就是 "AI" 如： AI: 当然可以
-  });
+  const conversationText = getBufferString(messages, "用户", "助手"); // 这里如果不替换，默认就是 "Human" 如： Human: 我想学做红烧肉 // 这里如果不替换，默认就是 "AI" 如： AI: 当然可以
   console.log("转化之后打印一下conversationText", conversationText);
   const summaryPrompt = `
     请总结以下对话的核心内容，保留重要信息：${conversationText}
@@ -95,8 +92,12 @@ async function summarizationMemoryDemo () {
     // 总结被丢弃旧消息
     const summary = await summarizeHistory(messagesToSummarize);
 
+    const summaryHistoryMessages = new SystemMessage(`以下是之前聊天的摘要：${summary}`)
+
     // 清空历史消息 只保留最近的消息
     await history.clear();
+    // 把摘要重新存进 history
+    history.addMessage(summaryHistoryMessages);
     for (const msg of recentMessages) {
       await history.addMessage(msg);
     }
@@ -106,5 +107,50 @@ async function summarizationMemoryDemo () {
   } else {
     console.log("\n消息数量未超过阈值，无需总结");
   }
+  const question = '我之前问你的糖色有什么技巧？'
+  const answer = await model.invoke([...(await history.getMessages()), new HumanMessage(question)]);
+  console.log(`\n回答: ${answer.content}`);
 }
 summarizationMemoryDemo().catch(console.error);
+/**
+ *             用户和 AI 聊天
+                     │
+                     ▼
+        InMemoryChatMessageHistory
+                     │
+                     ▼
+             当前有多少条消息？
+                     │
+          ┌──────────┴──────────┐
+          │                     │
+       <= 6条                  > 6条
+          │                     │
+       不处理                   ▼
+                        拆分历史消息
+                             │
+                   ┌─────────┴─────────┐
+                   │                   │
+             老消息 1~8          最近消息 9~10
+                   │                   │
+                   ▼                   │
+          getBufferString()            │
+                   │                   │
+                   ▼                   │
+             文本形式对话              │
+                   │                   │
+                   ▼                   │
+                  LLM                  │
+                   │                   │
+                   ▼                   │
+                 summary               │
+                   │                   │
+                   └──────────┬────────┘
+                              ▼
+                       下一轮上下文
+
+                     summary
+                        +
+                 recentMessages
+                        +
+                   newMessage
+ */

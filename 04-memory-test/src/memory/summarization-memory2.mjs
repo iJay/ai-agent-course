@@ -25,7 +25,7 @@ function countTokens (messages, encoder) {
 // ========== 总结策略演示（基于 token 计数） ==========
 async function summarizationMemoryDemo() {
   const history = new InMemoryChatMessageHistory();
-  const maxTokens = 20; // 超过 200 个 token 时触发总结
+  const maxTokens = 200; // 超过 200 个 token 时触发总结
   const keepRecentTokens = 80; // 保留最近消息的 token 数量（约占总数的 40%）
 
   const enc = getEncoding("cl100k_base");
@@ -56,9 +56,10 @@ async function summarizationMemoryDemo() {
   const totalTokens = countTokens(allMessages, enc);
   console.log("totalTokens", totalTokens);
   if (totalTokens >= maxTokens) {
-    // 从后往前累加消息，保留最近的消息直到达到 keepRecentTokens
+    // 从后往前累加消息token数量，直到保留最近的消息token数量达到 keepRecentTokens为止
     const recentMessages = []
     let recentTokens = 0
+    // token计算 是基于完整的message.content字符串计算的, 超出keepRecentTokens的token数量不会被保留
     for (let i = allMessages.length - 1;i >= 0;i--) {
       const msg = allMessages[i];
       const content = typeof msg.content === 'string' ? msg.content: JSON.stringify(msg.content);
@@ -74,14 +75,16 @@ async function summarizationMemoryDemo() {
     const summarizeTokens = countTokens(messagesToSummarize, enc);
 
     console.log("\n💡 Token 数量超过阈值，开始总结...");
-    console.log(`📝 将被总结的消息数量: ${messagesToSummarize.length} (${summarizeTokens} tokens)`);
-    console.log(`📝 将被保留的消息数量: ${recentMessages.length} (${recentTokens} tokens)`);
+    console.log(`📝 将被总结的消息和对应token数量: ${messagesToSummarize.length} (${summarizeTokens} tokens)`);
+    console.log(`📝 将被保留的消息和对应token数量: ${recentMessages.length} (${recentTokens} tokens)`);
 
     // 总结将被丢弃的旧消息
     const summary = await summarizeHistory(messagesToSummarize);
 
     // 清空历史消息，只保留最近的消息
     await history.clear();
+    const summaryHistoryMessages = new SystemMessage(`以下是之前聊天的摘要：${summary}`);
+    history.addMessage(summaryHistoryMessages);
     for (const msg of recentMessages) {
       await history.addMessage(msg);
     }
@@ -93,6 +96,9 @@ async function summarizationMemoryDemo() {
       return `${m.constructor.name} (${tokens} tokens): ${m.content}`;
     }).join('\n  '));
     console.log(`\n总结内容（不包含保留的消息）: ${summary}`);
+    const question = '我之前问你的糖色有什么技巧？'
+    const answer = await model.invoke([...(await history.getMessages()), new HumanMessage(question)]);
+    console.log(`\n回答: ${answer.content}`);
   } else {
     console.log(`\nToken 数量 (${totalTokens}) 未超过阈值 (${maxTokens})，无需总结`);
   }
@@ -102,10 +108,7 @@ summarizationMemoryDemo().catch(console.error);
 
 async function summarizeHistory(messages) {
   if (messages.length === 0) return "";
-  const conversationText = getBufferString(messages, {
-    humanPrefix: "用户",
-    aiPrefix: "助手",
-  });
+  const conversationText = getBufferString(messages, "用户", "助手");
   const summaryPrompt = `请总结以下对话的核心内容，保留重要信息：
 
 ${conversationText}
