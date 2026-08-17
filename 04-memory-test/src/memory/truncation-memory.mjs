@@ -63,7 +63,7 @@ async function tokenCountTruncation() {
     { type: 'human', content: '我喜欢艺术和音乐' },
     { type: 'ai', content: '艺术和音乐都是很好的爱好，它们能激发创作灵感。' },
     { type: 'human', content: '我擅长 UI/UX 设计' },
-    { type: 'ai', content: 'UI/UX 设计非常设计非常设计非常重要设计非常重要设计非常重要，好的用户体验能让产品更成功！哈哈哈哈哈哈哈哈1哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈' },
+    { type: 'ai', content: 'UI/UX 设计非常设计非常设计非常重要设计非常重要设计非常重要，好的用户体验能让产品更成功！哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈我擅长 UI/UX 设计我擅长 UI/UX 设计我擅长 UI/UX 设计' },
   ]
 
   // 添加所有消息
@@ -76,8 +76,28 @@ async function tokenCountTruncation() {
   }
 
   let allMessages = await history.getMessages();
-
+  // console.log('allMessages', allMessages)
   // 使用 trimMessages API：使用 js-tiktoken 计算 token 数量
+  // 它默认处理的是“完整 message”，而不是把一个 message 的 content 从 101 tokens 切成 100 tokens。
+  /**
+   * trimMessages() 的基本逻辑理解成
+   *           maxTokens = 100
+                 │
+                 ↓
+       ┌──────────────────┐
+       │ 尝试加入下一条    │
+       └────────┬─────────┘
+                ↓
+       加进去会 > 100？
+          /          \
+        是            否
+        ↓              ↓
+      舍弃           保留
+        │              │
+        └──────┬───────┘
+               ↓
+          继续处理
+   */
   const trimmedMessages = await trimMessages(allMessages, {
     maxTokens: maxTokens, // 允许保留的最大 token 数
     tokenCounter: async (msgs) => countTokens(msgs, enc), // 用这个函数计算 token 数
@@ -97,7 +117,7 @@ async function tokenCountTruncation() {
 }
 
 async function runAll() {
-  await messageCountTruncation();
+  //await messageCountTruncation();
   await tokenCountTruncation();
 }
 

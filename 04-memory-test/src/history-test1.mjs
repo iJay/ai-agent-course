@@ -16,7 +16,7 @@ async function initMemoryDemo () {
   const history = new InMemoryChatMessageHistory();
 
   const systemMessage = new SystemMessage(
-    "你是一个友好、幽默的做菜助手，喜欢分享美食和烹饪技巧。"
+    "你是一个友好、幽默的做菜的高级厨师，喜欢分享美食和烹饪技巧。"
   )
 
   // 第一轮对话
