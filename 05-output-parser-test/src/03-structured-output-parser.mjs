@@ -4,7 +4,7 @@ import { StructuredOutputParser } from '@langchain/core/output_parsers';
 
 // 初始化模型
 const model = new ChatOpenAI({
-  modelName: process.env.OPENAI_MODEL_NAME,
+  modelName: 'qwen-plus' || process.env.OPENAI_MODEL_NAME,
   apiKey: process.env.OPENAI_API_KEY,
   temperature: 0,
   configuration: {
@@ -12,9 +12,10 @@ const model = new ChatOpenAI({
   },
 });
 
+// StructuredOutputParser Class to parse the output of an LLM call.
 // 定义输出结构 借助StructuredOutputParser可以指定具体的json结构
 // 原理就是在提示词Prompt中 StructuredOutputParser里加入格式描述，根据这个格式来解析响应。
-const parser = StructuredOutputParser.fromNamesAndDescriptions({
+const parser = StructuredOutputParser.fromNamesAndDescriptions({ // Creates a new StructuredOutputParser from a set of names and descriptions.
   name: "姓名",
   brith_year: "出生年份",
   nationality: "国籍",

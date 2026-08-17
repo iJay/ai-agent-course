@@ -43,7 +43,7 @@ const scientistSchema = z.object({
   }).optional().describe("教育背景"),
   biography: z.string().describe("简短传记，100字以内")
 });
-// 从 zod schema 创建 parser
+// 从 zod schema 创建 parser fromZodSchema方法Creates a new StructuredOutputParser from a Zod schema.
 const parser = StructuredOutputParser.fromZodSchema(scientistSchema);
 
 const question = `请介绍一下居里夫人（Marie Curie）的详细信息，包括她的教育背景、研究领域、获得的奖项、主要成就和著名理论。
