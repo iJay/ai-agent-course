@@ -49,7 +49,7 @@ try {
   for await (const chunk of stream) {
     if (chunk.length > 0) {
       const toolCall = chunk[0];
-      // console.log('chunk',chunk)
+      console.log('toolCall',toolCall)
       // 获取当前工具调用的完整参数内容
       // const currentContent = JSON.stringify(toolCall.args || {}, null, 2);
 
