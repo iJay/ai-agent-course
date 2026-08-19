@@ -1,0 +1,6 @@
+flowchart LR
+    S[System Template] --> P[ChatPromptTemplate]
+    H[history: Message array] --> MP[MessagesPlaceholder]
+    MP --> P
+    U[current_input] --> P
+    P --> M[最终 messages]

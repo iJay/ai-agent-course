@@ -1,0 +1,8 @@
+flowchart TD
+    I[Input] --> N[Normalize Lambda]
+    N --> MAP[Map: parallel retrieval / context]
+    MAP --> BR{Branch}
+    BR -->|有证据| GEN[Prompt → Model → Parser]
+    BR -->|无证据| FB[Fallback]
+    GEN --> OUT[Output]
+    FB --> OUT

@@ -1,0 +1,11 @@
+flowchart TD
+    U[本轮用户消息] --> CM[Context Manager]
+    ST[短期会话消息] --> CM
+    SUM[历史摘要] --> CM
+    LT[长期记忆 / 向量库] --> RET[按当前问题检索]
+    RET --> CM
+    SYS[系统指令] --> CM
+    CM --> L[本次 LLM 调用]
+    L --> R[AIMessage]
+    R --> ST
+    R --> LT

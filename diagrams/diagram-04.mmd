@@ -1,0 +1,8 @@
+flowchart TD
+    Q[本轮问题] --> CX[本轮 Context]
+    ST[短期历史: 当前 thread] --> CX
+    LM[长期记忆: 用户偏好/历史事件] --> RET1[相关性检索]
+    RET1 --> CX
+    KB[知识库: 文档/产品资料] --> RET2[RAG 检索]
+    RET2 --> CX
+    CX --> L[LLM]

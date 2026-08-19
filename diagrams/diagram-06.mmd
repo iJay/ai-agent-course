@@ -1,0 +1,7 @@
+flowchart LR
+    Q[Question] --> QE[Query Embedding]
+    QE --> V[Vector / Hybrid Search]
+    V --> RR[Rerank + Filter + Deduplicate]
+    RR --> P[Prompt with citations]
+    P --> L[LLM]
+    L --> A[Answer + evidence]

@@ -53,7 +53,7 @@ async function main () {
       collection_name: COLLECTION_NAME,
       filter: `mood == "sad"` // 这里的sad需要使用双引号包裹 道理同上
     })
-    console.log(`✓ Deleted ${conditionResult.delete_cnt} record(s) with mood="sad"\n`);
+    console.log(`✓ Deleted ${collectionResult.delete_cnt} record(s) with mood="sad"\n`);
   } catch (error) {
     console.error('Error:', error.message);
   }

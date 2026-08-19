@@ -1,0 +1,7 @@
+flowchart LR
+    A[personPrompt] --> F[finalPrompt]
+    B[contextPrompt] --> F
+    C[taskPrompt] --> F
+    D[formatPrompt] --> F
+    F --> V[PromptValue]
+    V --> L[Chat Model]

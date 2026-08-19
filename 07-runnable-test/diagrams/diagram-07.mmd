@@ -1,0 +1,7 @@
+flowchart TD
+    S[state.messages/tools] --> A[assign response = llmChain]
+    A --> B{response 有 tool_calls?}
+    B -->|没有| F[追加 AIMessage; done=true]
+    B -->|有| T[执行工具]
+    T --> M[追加 AIMessage + ToolMessages; done=false]
+    M --> LOOP[外层 for 进入下一轮]

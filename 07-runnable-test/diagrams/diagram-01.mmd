@@ -1,0 +1,7 @@
+flowchart LR
+    I[Input Object] --> P[PromptTemplate]
+    P --> PV[PromptValue]
+    PV --> M[Chat Model]
+    M --> AM[AIMessage]
+    AM --> O[Output Parser]
+    O --> R[Typed Result]

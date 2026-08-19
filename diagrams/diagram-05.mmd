@@ -1,0 +1,7 @@
+flowchart LR
+    S[Sources] --> L[Loaders]
+    L --> D[Documents + metadata]
+    D --> SP[Splitters]
+    SP --> CH[Chunks]
+    CH --> EM[Embeddings]
+    EM --> VS[Milvus]

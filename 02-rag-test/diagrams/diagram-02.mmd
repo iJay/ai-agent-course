@@ -1,0 +1,8 @@
+flowchart TD
+    A[原始文档] --> B{有明确结构?}
+    B -->|代码| C[fromLanguage]
+    B -->|Markdown/LaTeX| D[结构专用 Splitter]
+    B -->|普通文本| E[RecursiveCharacterTextSplitter]
+    E --> F{模型窗口要求严格?}
+    F -->|是| G[用 tokenizer 作为 lengthFunction]
+    F -->|否| H[先按字符调参]

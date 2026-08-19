@@ -1,0 +1,8 @@
+flowchart LR
+    A[Prompt Modules] --> B[ChatPromptTemplate]
+    H[Messages / RAG Context] --> B
+    E[Few-shot Examples] --> B
+    B --> M[Model]
+    Z[Zod Schema] --> M
+    M --> V[Validated Object]
+    V --> UI[Cards / Table / Form]

@@ -1,0 +1,14 @@
+flowchart TD
+    U[用户问题] --> AUTH[身份与租户上下文]
+    AUTH --> MEM[加载 thread 最近消息]
+    MEM --> AG[Agent]
+    AG -->|知识问题| RAG[按权限检索知识库]
+    RAG --> AG
+    AG -->|查/建工单| TOOL[工单 MCP Tool]
+    TOOL -->|写操作前| AP{需审批?}
+    AP -->|是| HUMAN[用户确认]
+    HUMAN --> TOOL
+    TOOL --> AG
+    AG --> SO[结构化答案 + citations + actions]
+    SO --> UI[前端渲染]
+    AG --> CP[Checkpointer / Audit]

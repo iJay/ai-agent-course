@@ -1,0 +1,8 @@
+flowchart LR
+    L[LLM] -->|tool_calls| AR[Agent Runtime]
+    AR --> LT[进程内 LangChain Tool]
+    AR --> MC[MCP Client]
+    MC --> MS1[本地 stdio Server]
+    MC --> MS2[远程 HTTP Server]
+    MS1 --> FS[文件/命令/数据库]
+    MS2 --> API[地图/浏览器/企业系统]

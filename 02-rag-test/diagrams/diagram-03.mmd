@@ -1,0 +1,8 @@
+flowchart LR
+    Q[问题] --> R1[召回: 向量 + 关键词]
+    R1 --> F[metadata 过滤]
+    F --> RR[重排 rerank]
+    RR --> D[去重与邻块扩展]
+    D --> P[带引用 Prompt]
+    P --> L[LLM]
+    L --> E[答案与证据评估]

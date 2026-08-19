@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant App as Node App
+    participant M as Milvus
+    App->>M: hasCollection
+    alt 不存在
+      App->>M: createCollection schema
+      App->>M: createIndex vector
+    end
+    App->>M: loadCollection
+    App->>App: embed documents
+    App->>M: insert / upsert entities
+    App->>M: search query vector

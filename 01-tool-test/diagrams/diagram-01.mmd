@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant U as 用户
+    participant A as Agent 循环
+    participant L as Chat Model
+    participant T as 本地 Tool 或 MCP Tool
+    U->>A: 自然语言任务
+    A->>L: messages + tools schema
+    L-->>A: AIMessage.tool_calls
+    A->>T: invoke(toolCall.args)
+    T-->>A: 执行结果
+    A->>L: ToolMessage + tool_call_id
+    L-->>A: 最终回答或下一批 tool_calls
+    A-->>U: 最终结果

@@ -1,0 +1,7 @@
+flowchart LR
+    H[Host 应用] --> C[MCP Client]
+    C <-->|JSON-RPC| S1[本地 MCP Server]
+    C <-->|JSON-RPC| S2[远程 MCP Server]
+    S1 --> T1[Tools]
+    S1 --> R1[Resources]
+    S2 --> T2[Tools / APIs]

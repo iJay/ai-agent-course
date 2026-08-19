@@ -1,0 +1,11 @@
+flowchart TD
+    U[用户目标] --> C[构造本轮 Context]
+    C --> L[LLM 推理]
+    L --> D{下一步是什么?}
+    D -->|直接回答| F[最终结果]
+    D -->|调用工具| T[Tool / MCP]
+    T --> O[Observation / ToolMessage]
+    O --> S[更新状态与 Memory]
+    S --> C
+    D -->|需要资料| R[Retriever / RAG]
+    R --> S

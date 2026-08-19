@@ -1,0 +1,7 @@
+flowchart LR
+    T[原始文本] --> X[LLM 抽取]
+    X --> Z[Zod 校验]
+    Z --> B[业务校验与规范化]
+    B --> P[预览 / 人工确认]
+    P --> SQL[参数化 SQL / 事务]
+    SQL --> AUDIT[审计与可回滚记录]

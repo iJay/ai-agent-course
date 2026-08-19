@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> CallModel
+    CallModel --> Final: tool_calls 为空
+    CallModel --> ExecuteTools: 存在 tool_calls
+    ExecuteTools --> AppendToolMessages
+    AppendToolMessages --> CallModel
+    Final --> [*]

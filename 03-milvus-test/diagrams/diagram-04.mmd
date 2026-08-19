@@ -1,0 +1,6 @@
+flowchart LR
+    E[天龙八部.epub] --> L[EPubLoader 按章节]
+    L --> S[Recursive Splitter 500/50]
+    S --> B[按章节批量 Embedding]
+    B --> I[Milvus insert]
+    I --> O[id + book + chapter + index + content + vector]

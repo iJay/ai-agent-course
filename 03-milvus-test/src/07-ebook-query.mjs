@@ -44,7 +44,7 @@ async function main () {
 
     // 向量搜索
     console.log('Searching for similar ebook content...');
-    const query = "乔峰为什么被人所称道？"
+    const query = "有几个女性角色喜欢段誉？"
     console.log(`Query: "${query}"\n`);
 
     const queryVector = await getEmmbedding(query);

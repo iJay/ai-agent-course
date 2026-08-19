@@ -1,0 +1,9 @@
+flowchart TD
+    A[调用主 Runnable] --> B{成功?}
+    B -->|是| OK[返回]
+    B -->|否且可重试| R[退避后重试]
+    R --> A
+    B -->|不可重试或次数耗尽| F[Fallback Runnable]
+    F --> C{成功?}
+    C -->|是| OK
+    C -->|否| ERR[上抛错误]

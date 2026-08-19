@@ -1,0 +1,7 @@
+flowchart LR
+    O[较老消息] --> B[getBufferString]
+    B --> L[LLM 总结]
+    L --> S[Summary Message]
+    R[最近原始消息] --> C[新上下文]
+    S --> C
+    N[本轮新消息] --> C

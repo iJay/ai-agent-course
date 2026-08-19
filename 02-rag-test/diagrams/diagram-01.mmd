@@ -1,0 +1,17 @@
+flowchart LR
+    subgraph I[离线索引阶段]
+      A[网页/文件/业务数据] --> B[Document Loader]
+      B --> C[Document]
+      C --> D[Text Splitter]
+      D --> E[Chunks]
+      E --> F[Embeddings]
+      F --> G[Vector Store]
+    end
+    subgraph Q[在线问答阶段]
+      H[用户问题] --> I2[Query Embedding]
+      I2 --> J[相似度检索 Top K]
+      G --> J
+      J --> K[context + question]
+      K --> L[Chat Model]
+      L --> M[基于资料的回答]
+    end

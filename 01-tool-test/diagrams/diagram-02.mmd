@@ -1,0 +1,8 @@
+flowchart LR
+    S[SystemMessage] --> C[模型上下文 messages]
+    H[HumanMessage] --> C
+    C --> A[AIMessage]
+    A -->|有 tool_calls| E[执行工具]
+    E --> T[ToolMessage]
+    T --> C
+    A -->|无 tool_calls| F[最终回答]

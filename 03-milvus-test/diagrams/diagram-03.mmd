@@ -1,0 +1,9 @@
+flowchart TD
+    V[全部向量] --> K[K-means 聚类]
+    K --> C1[簇 1]
+    K --> C2[簇 2]
+    K --> C3[簇 ... nlist]
+    Q[查询向量] --> N[选最近的 nprobe 个簇]
+    C1 --> N
+    C2 --> N
+    N --> R[簇内精确比较并返回 Top K]

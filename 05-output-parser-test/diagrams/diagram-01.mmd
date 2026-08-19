@@ -1,0 +1,5 @@
+flowchart LR
+    A[只在 Prompt 里说返回 JSON] --> B[JsonOutputParser]
+    B --> C[Zod StructuredOutputParser]
+    C --> D[模型原生结构化输出或 Tool Calling]
+    D --> E[业务校验 + 权限校验]

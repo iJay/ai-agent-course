@@ -1,0 +1,10 @@
+flowchart LR
+    A[SystemMessage] --> M[messages]
+    B[HumanMessage] --> M
+    C[历史 AI/Tool Messages] --> M
+    D[Tool Schemas] --> L[Chat Model]
+    M --> L
+    L --> E[AIMessage]
+    E -->|content| TEXT[文本/多模态内容]
+    E -->|tool_calls| CALLS[工具名 + args + id]
+    E -->|metadata| META[token/finish reason]

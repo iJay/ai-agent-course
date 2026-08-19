@@ -1,0 +1,6 @@
+flowchart LR
+    T[Prompt Template vN] --> D[固定数据集]
+    D --> M[目标模型/配置]
+    M --> E[格式、事实、风格、成本评估]
+    E -->|通过| R[灰度发布]
+    E -->|失败| T

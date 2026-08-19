@@ -1,0 +1,10 @@
+sequenceDiagram
+    participant M as Model
+    participant A as App
+    participant U as UI
+    M-->>A: AIMessageChunk 1
+    A-->>U: 追加文本
+    M-->>A: AIMessageChunk 2
+    A-->>U: 追加文本
+    M-->>A: done / usage
+    A-->>U: 完成状态

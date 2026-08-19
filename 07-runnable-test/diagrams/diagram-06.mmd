@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant C as Caller
+    participant W as RunnableWithMessageHistory
+    participant H as History by sessionId
+    participant R as Inner Chain
+    C->>W: question + configurable.sessionId
+    W->>H: getMessages
+    W->>R: history + question
+    R-->>W: answer
+    W->>H: append question + answer
+    W-->>C: answer

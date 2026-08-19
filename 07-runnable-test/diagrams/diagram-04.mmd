@@ -1,0 +1,8 @@
+flowchart TD
+    I[input] --> C1{positive?}
+    C1 -->|yes| P[positive handler]
+    C1 -->|no| C2{negative?}
+    C2 -->|yes| N[negative handler]
+    C2 -->|no| C3{even?}
+    C3 -->|yes| E[even handler]
+    C3 -->|no| D[default]
