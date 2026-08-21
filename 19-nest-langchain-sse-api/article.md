@@ -21,8 +21,6 @@ nest new hello-nest-langchain
 
 视频 1：创建 Nest 项目
 
-[视频](./videos/1.mp4)
-
 <video src="./videos/1.mp4" controls width="600"></video>
 
 进入项目目录看一下：
