@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/NMByQQfVwfeksLs96gmjBlfuJw4669w8FvBibF14MS2OiaV2Pd84q4t3gCk6yqRdxO5Kibh6slv0lXQDia3wZdctHn1sG7vZHMlfT7fqjT27cyY/640?wx_fmt=png&from=appmsg",
+      "filename": "image-01.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfddDqtUMCbjrPJK4sdz6kOdHZINv4HQuyD8POvicnicTJiaZZaZNLf86r0hrWicDu34EZa022T5e75jHmgO9A4l9kD8k2ia7CiahibDFk/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-02.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_png/NMByQQfVwff7s8JCUS7yl48VKeibu5ofKdbibqiatdOWibntIQ5qHRuaaO8pHLd0EL8gf04Y0d39bvP6mfI5yWWFZsDZia53BYLOhV2lDe93FgBo/640?wx_fmt=png&from=appmsg",
+      "filename": "image-03.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfcY7ENXQlQEOBiahhJ3uKZySPPUxNTORk8cXV32MmBZ36rWcyftwd4H7x8NEiaZZ6Tuy3PtYc2ox7I3giaiciaR4sj8S3OjibxUIAibEo/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-04.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/NMByQQfVwfc1BqkwaIcwYkpEHUK2NrKFlw7yOCUytfibiaMW3DSwoSey8Boia2nHoFZVnXGdKTA6pjRzgALKYibzfR2PEttYn2UjppTU9u1tnWU/640?wx_fmt=png&from=appmsg",
+      "filename": "image-05.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NMByQQfVwfe9pFnia38P7aGppHeLWicVf8fMaGViasokibfiawoS3evs5K5VR2ASvekDicP51XGJBMHucic1zgylMiazMIIYSbHt7dicRoou7LXCibSick/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-06.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfch8r94w4mt7yiaricuvyhm5PHeqDO6z01wCD7CkHNXdN1ibkmYgchPN7nXjiaLX9cG69EXibUoZNrzzVLibBVwLZTUjHxfGqqDib6SLY/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-07.jpg"
+    }
+  ],
+  "videos": [
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4605945553062199303",
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4605946850158952449",
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4605948635506196481"
+  ]
+}

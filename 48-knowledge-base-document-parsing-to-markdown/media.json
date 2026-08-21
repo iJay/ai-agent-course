@@ -1,0 +1,44 @@
+{
+  "images": [
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/NMByQQfVwfd80OGvAuTAddt7yJoSN3hjSlyVOt9Y8KCYP6yiax5nicvQRDFIGYBYibEicLehNgxLrJ9YbEe4aA7hDzVm1DibyZUATGv6EicPK8aKs/640?wx_fmt=png&from=appmsg",
+      "filename": "image-01.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfdiaGcaLlepYAichDjYMwgWKMcuCpXbpKXjUjfnQqTErk63sMlL4SbMKcN3w7570LiaDVewh6RtcFYyGN1LEcBakj20pDztDicgTdE/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-02.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfcLgBXcg00w1gfA8icazPSD1WfmFEKZHfV6DArTQOaWficpaxmeDMjb5ZRn8xZTVicpyOqxkDOuqdlxFxn7OzwfPBySyQQibDQKStA/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-03.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwffNicoMApDQYqFDicWic0aTiaAR2R9pDTY3rGeauvzxN6lLaicfBqLWNVTjw54YLoy4rAvCRzaNBxzhEwZjibBm9yaBla7ccy4xZ7TNQ/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-04.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/NMByQQfVwfeKJFuqictxIcNvXv0kau9zx6d2RecSc36HibeXtoxD5jtR9ofjvoL5IGMUyER0kuXAe72J6TyyavK1XNMLMmwK4ib8okYM10F5qU/640?wx_fmt=png&from=appmsg",
+      "filename": "image-05.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwffr4h2nvmNTmGZ8XsOBtIAwxYibicpiaLxHicuzWmgxTCM4S2bs8LLp5ibNojs1aBjfwox3u2ss6KYiaAgj4pTkNkmkGTbFEwLVE5xg0/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-06.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfellEXDjGJfbzINh8DKmma7DqUEfYRPV9KK76cPEPE1pyoe98rPaGm1S5Td2ibmUCLUjyb6Pt9T4Ueet5T4kdPrxrweFaEic4icKY/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-07.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NMByQQfVwfeFbwWn7km7kR0Y7nHNMvBH6qnbLYYrgDG03Cdoe7HGbS98Vj5TwSeQFUceykHKEjxiawyfXlC9jxYrwXxmWecCUK17KF5ibfqlc/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-08.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfcWn3DiaMJ4gEEywnKksPhMEbbjmrbDghfS03XRalEIVmpxuVbHAcqPqTKRbKUNnEouOX9uwsMyuppYcqz0DoOS0h18cKErBABk/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-09.jpg"
+    }
+  ],
+  "videos": [
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4610974347329978369",
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4610975968663650308"
+  ]
+}

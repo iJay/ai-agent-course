@@ -1,0 +1,52 @@
+{
+  "images": [
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NMByQQfVwfeOCiazbyuFfAlicefNbTW6rMMCB39iaHcdziboCnyunoMVoDdyKlmia2um6CianEl9rCh8fuQ97JX4VrZxYv53xfa2X1QxOutxZhgXs/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-01.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NMByQQfVwfdLo3smU1ibfavCfNq2gmAdjl4xcq5Iw7qepIza7JmbciaBuOEtnbDwwRxIHdQEibxsVxMibKpnDfwfqicBBR5GWFo5zLbj1nLBIAhw/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-02.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NMByQQfVwffBSibMK2dI9oMYwGVXBVyteY5PBDGFdVP7mtP8sc3VdjQgBCYAqMF4DrgleNX9ZibicI5cB1ibePzJR62bBH4e2VJGYTdl9AuPgHc/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-03.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfcWiaEz5NiamIVvTMMfKneDDs3HrlwqTiaSqHib6K43T9zCCTtS8l2mEfkFxADsUDoBuHLBicIibKw9sjSELkIJRG2VktA3YFZTNa844/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-04.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NMByQQfVwfeUywTlUNbupbfFOibHbXWrCr6EpA7KHJFR69OFIQiaLHEumC531RO9lvgyV4fwvx4KOWAjpKwCkQMnnYJ6j0LwnXzcG5iaSyP6yw/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-05.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwff1p1JtqMagv5c7EAEJUGQwatYsrNdFJTI1GnwLA5bIaEDJQKrBb98pDBQ8NLOd2z30yicHYw0pjr5h8WF7Cut0cswwTlK52f8M/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-06.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfc6zX0iaYdCMDUbaDBmxkkTuBHicibx86mPgPicKMgYpSMeXBkjbcZALsAdgDQM0danNdzhuEsKmJQkRk3D88fDIvb6zvuvLCvra3I/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-07.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwffa0FpvU9PcicaYdh4FLLKnqr5fbsOdPLXdY8y4qw0ElOWy3efEAbiaFnOssMaCV9icb2BnQdF6WERk3s2LMe84J2qXwKKJWSl3vo/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-08.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfdYDGNVZOg8fq9qpt0qETpU3vvbujDn9aHRjQhMfHzFEQO51rltFBh2mS08OUoQAhJHPLt18UEOHialUvKRmrfsWXwIyVKkWAew/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-09.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfdqvVLm74hapANaAFMBf4DbohGhjbf5NkgxEyNz2xTmDFWNX4ficua8LjwmdlfCHoNulTwa8iaiaIorVcchKMy9Sf1M9nqe6TRbRA/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-10.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NMByQQfVwfcEu5jPymiapBmdmUBGJKIqKAeRUNy1qtfyq7cacFSrkEAYUiaCLzBy6R12KGPSRspEicicoWoFWvpDicjEpuZF80Ye7kOlmUM2JLVc/640?wx_fmt=webp&from=appmsg",
+      "filename": "image-11.jpg"
+    }
+  ],
+  "videos": [
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4639183098214350848",
+    "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4639184351337922564"
+  ]
+}
