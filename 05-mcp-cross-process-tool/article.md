@@ -1,10 +1,3 @@
----
-title: "MCP：可跨进程调用的 Tool"
-author: "神说要有光（神光的幸福生活）"
-published: "2025-12-24 08:10"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw%3D%3D&mid=2247483924&idx=1&sn=f8329779692e50d669b7386eb613a8b4&chksm=f1a5c7a4d75b8f6ca4f02fa7b32e5ccf4e1352b6d6b669d4c4515b913af6d01181305526c65d#rd"
----
-
 # MCP：可跨进程调用的 Tool
 我们已经写了一些 tool 了：读写文件和目录、执行命令
 

@@ -1,10 +1,3 @@
----
-title: "Agent 的对象存储方案：MinIO、RustFS、阿里云 OSS"
-author: "神说要有光"
-published: "2026-06-30 14:20"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486481&idx=1&sn=a92727efcdfa0368156c30b6afce3829&chksm=f1f870b6f17c9403e97dad572d75dba7ae06c0a32467b76ab92b88626a2cf3e1d70f17d103b2#rd"
----
-
 # Agent 的对象存储方案：MinIO、RustFS、阿里云 OSS
 AI Agent 在跑业务的时候，时时刻刻都要读写各种文件。
 

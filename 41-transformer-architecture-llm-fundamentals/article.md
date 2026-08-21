@@ -1,10 +1,3 @@
----
-title: "图解 Transformer 架构：大模型底层原理"
-author: "神说要有光"
-published: "2026-06-15 23:01"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486322&idx=1&sn=2a468250694a1eaadd9f2bb2202b602a&chksm=f1d6e18a30dd2b20ea529206fb9eafc542c34ab8e109960bb2db671decb2b9585d0decb73dad#rd"
----
-
 # 图解 Transformer 架构：大模型底层原理
 我们学了 Agent 的全流程，如何在 loop 中调用工具、检索知识、长短期记忆等。
 

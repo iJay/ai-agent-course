@@ -1,10 +1,3 @@
----
-title: "Mem0：分层记忆 + 三路召回的长期记忆方案"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-06-06 20:15"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486247&idx=1&sn=9cec8abc07113a6ffa12d67e23dc78b6&chksm=f19123f6d967ed2a8a7f345065209c4be6e11dc2b54f8589ab10e98d536c1a3425377f4d11b7#rd"
----
-
 # Mem0：分层记忆 + 三路召回的长期记忆方案
 我们用 DeepAgents 的中间件做了消息摘要和截断，并用 Redis 搭建短期记忆存储。
 

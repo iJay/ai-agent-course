@@ -1,10 +1,3 @@
----
-title: "RAG：把文档向量化，基于向量实现真正的语义搜索"
-author: "神说要有光（神光的幸福生活）"
-published: "2025-12-29 23:55"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484046&idx=1&sn=56ea6409d3d530e08d58d06e60b5bdde&chksm=f140debf687b025b06c1738e5c556a8b63d2fd037fed6a5721f4c767f9c42ce55abccb4fda91#rd"
----
-
 # RAG：把文档向量化，基于向量实现真正的语义搜索
 大模型所知道的知识，取决于在训练的时候给它的数据集。
 

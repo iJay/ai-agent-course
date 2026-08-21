@@ -1,10 +1,3 @@
----
-title: "Nest + tool 实现 OpenClaw 同款定时任务功能（下）"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-03-19 13:56"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247485487&idx=1&sn=fc0f5865df6976aaf447a49a00defebc&chksm=f14f586b2f1292f2dfbc2214bb8879e3f70008e583250d9fefd5d47729de4f05906fbf476a57#rd"
----
-
 # Nest + tool 实现 OpenClaw 同款定时任务功能（下）
 前面实现了发送邮件、网络搜索的 tool，这篇我们继续来实现数据库增删改查、定时任务的 tool：
 

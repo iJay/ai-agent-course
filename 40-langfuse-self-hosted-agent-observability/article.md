@@ -1,10 +1,3 @@
----
-title: "LangFuse：开源可内网部署的 Agent 全链路监测方案"
-author: "神说要有光"
-published: "2026-07-29 18:00"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486840&idx=1&sn=eb3f78dc4c842f54a01b9af80fa97b75&chksm=f1c3b1760e21dbe14dc11ad5797e981410e36bfe20304ed203066d2f54186affded48d7d9dae#rd"
----
-
 # LangFuse：开源可内网部署的 Agent 全链路监测方案
 前面学了用 LangSmith 做 Agent 的全链路监测，以及跑效果评估的实验。
 

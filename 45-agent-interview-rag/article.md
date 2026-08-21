@@ -1,10 +1,3 @@
----
-title: "Agent 面试题押题精讲：RAG 篇"
-author: "神说要有光"
-published: "2026-08-05 00:06"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486971&idx=1&sn=0969d3b1f5fe5178cddea828e7490c7d&chksm=f115d736a4dd621b591f57a9321f19de421b9a61ef7a90309905390914828219548f503e4bf5#rd"
----
-
 # Agent 面试题押题精讲：RAG 篇
 这节开始更一下 Agent 岗的面试题，很多都是学员去面试真实遇到的。
 

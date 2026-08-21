@@ -1,10 +1,3 @@
----
-title: "结构化大模型输出：output parser 还是 tool？"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-01-27 21:54"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484490&idx=1&sn=cc53b871292d94f79d06902bedc888aa&chksm=f19b9b5f33ce8c49755fbe82719df12a2a25823103c1e1cab8109adf5133f770f1be8ae6de27#rd"
----
-
 # 结构化大模型输出：output parser 还是 tool？
 我们已经调用大模型完成过很多功能了，但输出一直没做控制，都是自然语言的形式。
 

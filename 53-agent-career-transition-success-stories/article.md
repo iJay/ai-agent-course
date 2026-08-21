@@ -1,10 +1,3 @@
----
-title: "学员真实转型 Agent 成功经验，给大家一些信心"
-author: "神说要有光"
-published: "2026-08-19 11:27"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247487228&idx=1&sn=b9c67048918e7e0eea2a8666cef533c4&chksm=f12331819fba84bd23c69473cafff633325b5c82d0cd95c6512aef452d643b2dd29c4d17a506#rd"
----
-
 # 学员真实转型 Agent 成功经验，给大家一些信心
 很多学员准备转型 Agent 全栈，但不知道会不会成功，想看看其他人都是怎么样的。
 

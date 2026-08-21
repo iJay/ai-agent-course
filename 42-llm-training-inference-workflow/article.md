@@ -1,10 +1,3 @@
----
-title: "大模型训练、推理全流程详细图解"
-author: "神说要有光"
-published: "2026-06-22 22:46"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486399&idx=1&sn=46ce26712aba77ce5ae2ea2fea5953be&chksm=f105ea8f0c86b65bcd4761659f1234a5d387fb93966557409dd7cce818287695a2d20cb3c9bf#rd"
----
-
 # 大模型训练、推理全流程详细图解
 上节学了 Transformer 架构的 Encoder、Decoder 两种类型。
 

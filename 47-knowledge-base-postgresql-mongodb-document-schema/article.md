@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：PostgreSQL+MongoDB 的文档模块数据库设计"
-author: "神说要有光"
-published: "2026-07-15 23:32"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486645&idx=1&sn=cd2f923ff5c39e08c0735a8fa09cfe30&chksm=f1232d0f7c95697865860cb26d64731913fd9ce8a241d6300edef6b15ca26bda8b53fdd2b2f8#rd"
----
-
 # 企业级知识库项目：PostgreSQL+MongoDB 的文档模块数据库设计
 知识库项目会有很多模块，比如用户模块、文档模块、AI 问答模块、知识图谱模块、统计模块等
 

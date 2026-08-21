@@ -1,10 +1,3 @@
----
-title: "DeepAgents：开箱即用的 skill、上下文压缩等 middleware"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-05-23 22:45"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486117&idx=1&sn=c66273b7af6f0fbeceeec8baa565dfff&chksm=f10bae15cf2815dd1cc8f62fd6d00bf97f9269234a9341b62808daba80f7f1cb034921ccea65#rd"
----
-
 # DeepAgents：开箱即用的 skill、上下文压缩等 middleware
 我们学了 LangChain、LangGraph，可以基于它们实现各种 Agent。
 

@@ -1,10 +1,3 @@
----
-title: "Redis：实现 Agent 短期记忆存储的最佳方案"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-06-01 12:41"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486205&idx=1&sn=c59489e4011fb3a08329e79867176338&chksm=f1d9913e48822b2215bad4ab96b7972c2372069375b0a7ae38f4b9173b62fa447dc125881062#rd"
----
-
 # Redis：实现 Agent 短期记忆存储的最佳方案
 用户和 Agent 聊了几轮之后，对话上下文该存放在哪里呢？
 

@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：基于消息队列的异步 RAG 流水线"
-author: "神说要有光"
-published: "2026-08-07 18:01"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247487090&idx=1&sn=65f56033f183be8731ef2676ecdde9b3&chksm=f16ddffb3918419eb14d34d887b4362308549282182a3b507f5d253754e9ee45d891ddf16b43#rd"
----
-
 # 企业级知识库项目：基于消息队列的异步 RAG 流水线
 上节更了文档解析入库。
 

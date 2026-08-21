@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：文档审核机制、四种状态流转"
-author: "神说要有光"
-published: "2026-08-17 21:43"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247487193&idx=1&sn=01cad9266150525d99d53f568d2b688a&chksm=f13291a67fe77e719ad833102825176cfd6e4ecc41706195fd0a04ad08e8e323ade90df6175b#rd"
----
-
 # 企业级知识库项目：文档审核机制、四种状态流转
 前面完成了文档发布后的流程：
 

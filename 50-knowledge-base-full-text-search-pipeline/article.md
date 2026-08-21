@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：全文检索链路"
-author: "神说要有光"
-published: "2026-08-07 21:29"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247487118&idx=1&sn=72238127b50111da90fc4d3c4a520bbc&chksm=f154c5503b1b1d1e4ac4f647bc6b430f455d780813977875a4eaf2ab0f3dab4e99320ac1da52#rd"
----
-
 # 企业级知识库项目：全文检索链路
 文档发布后，会给 RabbitMQ 发消息
 

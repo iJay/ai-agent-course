@@ -1,10 +1,3 @@
----
-title: "真实 Agent 简历参考库"
-author: "神说要有光"
-published: "2026-07-22 12:35"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486723&idx=1&sn=e7b2ac3332d3b7bff487c45a88e69993&chksm=f155e9954eb2bb9811186d35c0dfce15fdfee6744cc938321856605ee8dd5b0b93d635910ed2#rd"
----
-
 # 真实 Agent 简历参考库
 很多同学学完 Agent 开发，做完 Agent 项目，但是不知道怎么把它写到简历上。
 

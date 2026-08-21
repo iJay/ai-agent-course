@@ -1,10 +1,3 @@
----
-title: "多模态与 OSS 前端直传实战：AI 画板"
-author: "神说要有光"
-published: "2026-07-10 10:38"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486598&idx=1&sn=1bbef1dee3b95188619690c08c415b83&chksm=f1138a790877e9edd2d61930bd0ec2dc2b22151531f674cf0aaf53ee24c363af90006c07bca0#rd"
----
-
 # 多模态与 OSS 前端直传实战：AI 画板
 之前我们的 Agent 都是输入文字、返回文字。
 

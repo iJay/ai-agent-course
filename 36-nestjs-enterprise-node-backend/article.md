@@ -1,10 +1,3 @@
----
-title: "Nest 进阶：企业级 Node.js 后端最主流框架"
-author: "神说要有光"
-published: "2026-06-11 12:51"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486280&idx=1&sn=f16d32463f752ba634a7a0cef1d562fd&chksm=f1e8782b19d3aa8db07dd838ebf25a7a089f00ad86e9e69d3f97cb4cdb0a283cfa7c700bcc26#rd"
----
-
 # Nest 进阶：企业级 Node.js 后端最主流框架
 业务项目的 Agent 都是跑在后端的，所以除了学习 Agent 框架外，我们还要学后端框架。
 

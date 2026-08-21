@@ -1,10 +1,3 @@
----
-title: "DeepAgents 实战：多 Agent 架构的深度调研助手"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-05-29 22:30"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486144&idx=1&sn=39c708730abb6a01d4da7235291bb686&chksm=f1bea416ae0efeb334c505d445934d8f641b39922c44f8084334fc3de00c484d5b59dad8fbcf#rd"
----
-
 # DeepAgents 实战：多 Agent 架构的深度调研助手
 前面学了 DeepAgents 的各种 middleware，但是太散了。
 

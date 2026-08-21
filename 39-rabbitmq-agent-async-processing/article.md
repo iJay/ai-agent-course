@@ -1,10 +1,3 @@
----
-title: "RabbitMQ：Agent 中异步处理的标配方案"
-author: "神说要有光"
-published: "2026-07-26 18:42"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486822&idx=1&sn=6e344ad94b33901d59ebaca76c708649&chksm=f125cbfe9cda10e380192c421d335cbc8f212974c952eceebf93282d7bc2858f8eb233151329#rd"
----
-
 # RabbitMQ：Agent 中异步处理的标配方案
 RAG 流程里，pdf、docx、pptx 等各类文档上传后会解析为 markdown 格式
 

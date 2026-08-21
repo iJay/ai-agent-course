@@ -1,10 +1,3 @@
----
-title: "PostgreSQL：AI 时代最适合的数据库"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-05-30 23:37"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486177&idx=1&sn=b34a494868ddd0fe21a89f6b0cfea7fe&chksm=f11c3bff0e6c5431768fe82d8c1ee34a90eb534b59919e61e5e84665d915f4160707f1524e3a#rd"
----
-
 # PostgreSQL：AI 时代最适合的数据库
 关系型数据库是互联网应用的基石。
 

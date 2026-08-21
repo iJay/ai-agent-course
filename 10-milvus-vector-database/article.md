@@ -1,10 +1,3 @@
----
-title: "向量数据库 Milvus：做 AI Agent 开发必备技术"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-01-13 14:12"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484247&idx=1&sn=dedd4d7ee1cb9c36c267382c11236fba&chksm=f15f6a1d34328a3e12b017ccc688410e06aef57636bd2730b48e5cd1836a39bd50b3882a51ec#rd"
----
-
 # 向量数据库 Milvus：做 AI Agent 开发必备技术
 前面我们实现了 RAG：
 

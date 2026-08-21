@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：项目介绍、多模态 RAG 流程梳理"
-author: "神说要有光"
-published: "2026-06-28 19:43"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486454&idx=1&sn=9890caf6b6ece38c218b73e8d33b84d2&chksm=f18d1f86d7869b4d27ff6202bfbb48b5b16b9defda8294c7b65a6dd9b1a1af6ab095a99e4dfe#rd"
----
-
 # 企业级知识库项目：项目介绍、多模态 RAG 流程梳理
 AI 时代，知识库已经是非常普遍的内部基建项目了。
 

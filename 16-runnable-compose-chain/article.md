@@ -1,10 +1,3 @@
----
-title: "Runnable：把写逻辑变成组装 chain"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-02-19 21:55"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484923&idx=1&sn=3a74ab00dc7e709bd21195888382858c&chksm=f1bb7ea46bd62343acab3930ee1abd5527df958b0141fe7bff7ef7e91634b863c44ce4a0c5c3#rd"
----
-
 # Runnable：把写逻辑变成组装 chain
 LangChain 很多 api 都实现了 Runnable 接口，比如 PromptTemplate、OutputParser、ChatOpenAI 等。
 

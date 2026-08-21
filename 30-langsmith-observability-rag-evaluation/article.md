@@ -1,10 +1,3 @@
----
-title: "LangSmith 全链路观测：从 Agent 调试到 RAG 量化评估"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-05-16 21:53"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486075&idx=1&sn=ffa42db13365d6b78be7c47842552ffb&chksm=f18ea9904004f199d5def3e1d5ff88994f5615cfef84343615f60489dd7ea296090dd93660fc#rd"
----
-
 # LangSmith 全链路观测：从 Agent 调试到 RAG 量化评估
 我们学了基于 LangChain、LangGraph 开发 Agent，但总有一种强烈的“盲盒感”。
 

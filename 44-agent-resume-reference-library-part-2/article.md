@@ -1,10 +1,3 @@
----
-title: "真实 Agent 简历参考库（二）"
-author: "神说要有光"
-published: "2026-07-25 17:13"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486787&idx=1&sn=ac01ea2be99264549717cf6decdf3c6c&chksm=f1e48c40aaff4b41b4a534a5af85b85c5d8ed96247e6a5c146cacfc198bc6f76efa1444c64e3#rd"
----
-
 # 真实 Agent 简历参考库（二）
 这节继续分享 10 份 Agent 方向简历。
 

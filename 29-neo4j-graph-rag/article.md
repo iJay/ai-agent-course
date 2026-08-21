@@ -1,10 +1,3 @@
----
-title: "Neo4j 知识图谱和 Graph RAG"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-05-09 15:10"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486041&idx=1&sn=c7dac8aa576141b1ca16e50d7d073443&chksm=f17a7af96299e4c701953872a459c91d1e5170385e8310c8d192c715b19b3721c42c44b1ef7e#rd"
----
-
 # Neo4j 知识图谱和 Graph RAG
 我们学了 Milvus 可以做向量检索，检索出语义相近的文档，学了 ElasticSearch 可以做 bm25 的全文检索，检索出包含对应关键词的文档，但它们都有个问题：
 

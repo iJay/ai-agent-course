@@ -1,10 +1,3 @@
----
-title: "Milvus + RAG 实战：电子书语义检索助手"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-01-16 20:04"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484302&idx=1&sn=e51bec1cf1ced4a6a7e35c7d7241f606&chksm=f15fea94d9f6e54a8efe53e6b7e329f0235883dcbebf0f62bfbe309fe2ccd7953207a2d3dfef#rd"
----
-
 # Milvus + RAG 实战：电子书语义检索助手
 我们学了 loader、splitter、向量数据库 Milvus，这样我们 RAG 流程就完整跑通了：
 

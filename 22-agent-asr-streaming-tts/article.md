@@ -1,10 +1,3 @@
----
-title: "给 Agent 加上语音交互：ASR + 流式 TTS"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-03-28 11:08"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247485581&idx=1&sn=8a3a727bc55a5531493e9098ec7ea5e1&chksm=f1be8cba6799f2178268cdea54467265d5e0e952b39d78193417b9b4be493c5d0c8232c4b428#rd"
----
-
 # 给 Agent 加上语音交互：ASR + 流式 TTS
 我们常用的 Agent 都有语音功能。
 

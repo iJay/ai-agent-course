@@ -1,10 +1,3 @@
----
-title: "高德 MCP + 浏览器 MCP：LangChain 复用别人的 MCP Server 有多爽！"
-author: "神说要有光（神光的幸福生活）"
-published: "2025-12-25 13:13"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247483989&idx=1&sn=1fdb1181382f1ae1c33083a5815e9459&chksm=f1d5046829b7749275c8bdbc3a7700468d97749d874bdd16adda1e50bfd3f1f362a0a17950cf#rd"
----
-
 # 高德 MCP + 浏览器 MCP：LangChain 复用别人的 MCP Server 有多爽！
 上节我们学了 MCP。
 

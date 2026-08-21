@@ -1,10 +1,3 @@
----
-title: "Memory 管理的三大策略：截断、总结、检索"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-01-22 22:29"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484388&idx=1&sn=4be18bbe9bb75fdba9dc050abfd61c62&chksm=f1118ab20ad34401c3d2853e0e92e0cc0751b184c39688026fe1da31892e2afe98e60188fe7f#rd"
----
-
 # Memory 管理的三大策略：截断、总结、检索
 我们给大模型扩展了 tool，让它可以做一些事情而不只是回答问题。给大模型扩展了 RAG，基于 query 获取向量数据库里相关的知识放入 prompt。但这些其实都依赖一个东西：Memory
 

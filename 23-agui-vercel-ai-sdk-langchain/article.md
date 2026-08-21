@@ -1,10 +1,3 @@
----
-title: "AGUI 协议：Vercel AI SDK + LangChain 实现流式组件渲染"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-04-04 19:04"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247485688&idx=1&sn=7f215c058e542b8b1c396f871277560b&chksm=f0f28c44c7850552bb7cf01b9c2d42440cc376bcacbec165daddd78acd86ecc9e4b5d7e87c0f#rd"
----
-
 # AGUI 协议：Vercel AI SDK + LangChain 实现流式组件渲染
 我们前面做的 Agent 功能上没啥问题，但是 UI 比较简陋，只有流式的文字：
 

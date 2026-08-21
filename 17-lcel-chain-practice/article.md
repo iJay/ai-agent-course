@@ -1,10 +1,3 @@
----
-title: "实战练习 LCEL 组装 chain"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-02-26 23:21"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484988&idx=1&sn=0b63b03d5caadd8ab99bce59094b190d&chksm=f19f1b1f2647677cb14e8d8c5176d872215e3e9605c8da9ff0cbcf3c6abab397c96e9a4950ab#rd"
----
-
 # 实战练习 LCEL 组装 chain
 我们学了 LangChain 的各种功能：tool、mcp、RAG、memory、prompt template、output parser 等，并且学了 LCEL 的写法，把流程组装成 chain 来调用。
 

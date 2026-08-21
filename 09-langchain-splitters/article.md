@@ -1,10 +1,3 @@
----
-title: "LangChain 全部 Splitter，其实只需要其中的一个"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-01-10 19:14"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484159&idx=1&sn=67fb03746d4c8f9cd66173d72f73e199&chksm=f1f87acc5817c99d0b52bb71d39d5086424adc72761000c2b6ef8059ef6ae2e039ba3c2d4dbd#rd"
----
-
 # LangChain 全部 Splitter，其实只需要其中的一个
 上节我们学了 loader 和 splitter
 

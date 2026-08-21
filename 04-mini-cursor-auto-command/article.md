@@ -1,10 +1,3 @@
----
-title: "实现 mini cursor：大模型自动调用 tool 执行命令"
-author: "神说要有光（神光的幸福生活）"
-published: "2025-12-22 15:17"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw%3D%3D&mid=2247483845&idx=1&sn=4df6696c4b029c65eb007ede6b627c47&chksm=f1de1713ccf9903f8a528f6c0f44c820db265a64e0a4f4de1841b1f6df6f7492641d59f33ea6#rd"
----
-
 # 实现 mini cursor：大模型自动调用 tool 执行命令
 上节我们给大模型扩展了读文件的 tool，你说一个文件路径让它解释，它就可以自动调工具读文件内容给出解释了。
 

@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：文档抽取 Neo4j知识图谱的实体"
-author: "神说要有光"
-published: "2026-08-14 20:40"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247487164&idx=1&sn=fb702206419490774a693480ce8d51aa&chksm=f1fe148b7dd0030a57dcfa89b597db94183affbed89a0bbb65e09ee03cce50aba1c108bc8391#rd"
----
-
 # 企业级知识库项目：文档抽取 Neo4j知识图谱的实体
 文档发布后，我们要把解析后的文档分别存入向量数据库、全文检索数据库、图数据库（Neo4j）。
 

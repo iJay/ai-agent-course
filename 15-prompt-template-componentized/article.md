@@ -1,10 +1,3 @@
----
-title: "Prompt Template：组件化管理 prompt"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-02-12 21:57"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484867&idx=1&sn=1d1c3049cbeb3e4f29dea1f893de01ab&chksm=f124f3de9d674b4b898bc18e959c7234bfc7f307cc4bfb0e0872b0b82e6b4f14ac99c28b08ad#rd"
----
-
 # Prompt Template：组件化管理 prompt
 prompt 毫无疑问是 AI Agent 中最核心的部分。
 

@@ -1,10 +1,3 @@
----
-title: "知识库的 loader 和 splitter：从各种来源加载文档并分割成小块"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-01-05 02:07"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484084&idx=1&sn=eb85be302b1efbb5407e5fb0d6c873b0&chksm=f10367fe9e04a78ce478625c21e50347beb1666cb980b0fe8fa865d6bbbc1886699394ad1b33#rd"
----
-
 # 知识库的 loader 和 splitter：从各种来源加载文档并分割成小块
 上节我们学了 RAG，它可以解决大模型的幻觉问题。
 

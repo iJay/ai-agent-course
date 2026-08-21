@@ -1,10 +1,3 @@
----
-title: "企业级知识库项目：PDF/XLSX/DOCX/PPTX 文件解析为 md 文档"
-author: "神说要有光"
-published: "2026-07-19 10:49"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247486686&idx=1&sn=efa29a92bbf50ea71a84214628783d86&chksm=f1432e9f3a57eb6350bb76a50efbfe08070102b9406f876ec4063771c933c54c6cd64f73543d#rd"
----
-
 # 企业级知识库项目：PDF/XLSX/DOCX/PPTX 文件解析为 md 文档
 上节我们做了文档模块的数据库设计，打通了从接口到数据库的流程。
 

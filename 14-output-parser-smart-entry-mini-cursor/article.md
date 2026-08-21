@@ -1,10 +1,3 @@
----
-title: "Output Parser 实战：智能录入 + 流式版 mini cursor"
-author: "神说要有光（神光的幸福生活）"
-published: "2026-02-04 12:43"
-source: "https://mp.weixin.qq.com/s?__biz=MzYzNzI2MTI2Nw==&mid=2247484627&idx=1&sn=3bbf20be9dfee4b9c1de2de5a2889750&chksm=f1331e4b511148a222fcb7b1f9dc159eaa39759e2ed4ae64c42c0be33b48b12e4e888c467baa#rd"
----
-
 # Output Parser 实战：智能录入 + 流式版 mini cursor
 前面学了大模型的输出控制：
 
