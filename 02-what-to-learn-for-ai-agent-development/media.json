@@ -1,0 +1,38 @@
+{
+  "images": [
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/JnZIbTicL4jWMUiabDiamSHCjWPuYZq5V66xxctCFmWNDMLWFlibLiaBicXdhWBNwjgicX25xoZD0UKsUkLRdyia668ZvA/640?wx_fmt=jpeg&from=appmsg",
+      "filename": "image-01.jpg"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/JnZIbTicL4jWMUiabDiamSHCjWPuYZq5V66LRo2GZXr9nQGSJdvqT6v6yqB6H2RpJrbiazkRHSyTuicyQt2fWAFtRCA/640?wx_fmt=png&from=appmsg",
+      "filename": "image-02.png"
+    }
+  ],
+  "videos": [
+    {
+      "vid": "wxv_4306914962825281544",
+      "duration": "01:03",
+      "filename": "video-01.mp4",
+      "player_url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4306914962825281544"
+    },
+    {
+      "vid": "wxv_4307376086000041991",
+      "duration": "00:28",
+      "filename": "video-02.mp4",
+      "player_url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4307376086000041991"
+    },
+    {
+      "vid": "wxv_4306909768532099094",
+      "duration": "01:29",
+      "filename": "video-03.mp4",
+      "player_url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4306909768532099094"
+    },
+    {
+      "vid": "wxv_4306914205669523456",
+      "duration": "00:29",
+      "filename": "video-04.mp4",
+      "player_url": "https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&action=mpvideo&auto=0&vid=wxv_4306914205669523456"
+    }
+  ]
+}
