@@ -93,16 +93,16 @@ controllers: [BookController],
 providers: [
     BookService,
     {
-provide: 'BOOK_REPOSITORY',
+	provide: 'BOOK_REPOSITORY',
       useFactory() {
-// 内存 mock 仓库，适合测试，无需外部依赖
-const books: { id: number; title: string }[] = [
-          { id: 1, title: 'Book 1' },
-          { id: 2, title: 'Book 2' },
-          { id: 3, title: 'Book 3' },
+        // 内存 mock 仓库，适合测试，无需外部依赖
+        const books: { id: number; title: string }[] = [
+              { id: 1, title: 'Book 1' },
+              { id: 2, title: 'Book 2' },
+              { id: 3, title: 'Book 3' },
         ];
-return {
-findAll: () => [...books]
+        return {
+           findAll: () => [...books]
         };
       },
     },
