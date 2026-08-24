@@ -28,7 +28,7 @@ OpenClaw 当然也有定时任务功能。
 
 它并没有把定时任务封装成 tool，但是有执行命令的 tool，所以绕了一层，也是一样：
 
-![文章图片 3](images/image-03.png)
+###### ![文章图片 3](images/image-03.png)
 
 再来看下 Nanobot 的实现，它是 mini 版 OpenClaw
 
